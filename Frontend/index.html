@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <link rel='stylesheet' href='"https://www.w3schools.com/w3css/5/w3.css"'>
+</head>
+<body>
+    <div class="parent" id="authButtons">
+            <button id="opensignup" class="button-29">Sign Up</button>
+            <button id="openlogin" class="button-29 popoy">Login</button>
+</div>
+
+<div class="modal hidden" id="modal">
+<div class="modal-card">
+    <div class="signupform form-hidden" id="signupform">
+        <form>
+             <div>
+                <label class="head">SignUp</label>
+             </div>
+             <div>
+                <label class="ll">Name</label>
+                <input type="text" class="in" name="name">
+             </div>
+             <div>
+                <label class="ll">Email</label>
+                <input type="email" class="in" name="email">
+             </div>
+             <div>
+                <label class="ll">Password</label>
+                <input type="text" class="in" name="password">
+             </div>
+             <div>
+                <label class="ll">Confirm Password</label>
+                <input type="text" class="in" name="confirmpassword">
+                <button class="button-85">submit</button>
+             </div>
+        </form>
+    </div>
+    <div class="loginform form-hidden" id="loginform">
+        <form>
+            <div>
+                <div>
+                   <label class="head">Login</label>
+               </div>
+               <div>
+                   <label class="ll">Email</label>
+                   <input type="email" class="in" name="email">
+               </div>
+               <div>
+                   <label class="ll">Password</label>
+                   <input type="text" class="in" name="password">
+               </div>            
+               <button class="button-85">submit</button>
+            </div>
+        </form>
+    </div>
+</div>
+</div>
+<div id="profile" class="profile hidden">
+    <h2>Welcome</h2>
+    <p><strong>Name:</strong><span id="profileName"></span></p>
+    <p><strong>Email:</strong><span id="profileEmail"></span></p>
+    <button id="logoutBtn" class="button-29">Logout</button>
+</div>
+<script src='main.js'></script>
+</body>
+</html>
